@@ -1,0 +1,80 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+.calculator-body{
+   background-color:rgb(0, 0, 0);
+   border:0.2rem solid black;
+   border-radius: 2%;
+   height:500px;
+   width:400px;
+   position: relative;
+   margin:auto;
+   top:75px;
+   display:flex;
+    flex-wrap: nowrap;
+    flex-direction:column; 
+   
+}
+.outputdiv{
+    height:300px;
+    width:400px;
+    border:0.5px solid rgb(24, 23, 23);
+}
+.calculator-tab{
+    height:100px;
+    width:400px;
+    display:flex;
+    
+
+    
+}
+/* .calculator-tab div{
+    width:100px;
+    border:0.5px solid rgb(24, 23, 23);
+    text-align:center;  
+    
+}
+
+       */
+
+.calculator-tab button{
+     margin:3px;
+    background-color:rgb(25, 24, 24);
+    border-radius:50%;
+    width: 100px;
+    flex:1;              /* button fills row height */
+    border: 0.5px solid rgb(24, 23, 23);
+    display: flex;              /* make each button a flex container */
+    justify-content: center;    /* horizontal centering */
+    align-items: center;        /* vertical centering */
+    font-size: 1.2rem;          /* better visibility */
+    cursor: pointer;   
+}
+.AC{
+    background-color:blueviolet;
+}
+.equal{
+    background-color:rgb(209, 100, 100);
+}
+.outputdiv{
+    color:white;
+}
+button:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+    transform:scale(1.1);
+   
+}
+@media (max-width: 650px) {
+    .calculator-body {
+        width: 90%;
+        height: auto;
+    }
+    .outputdiv {
+        width: 100%;
+    }
+    .calculator-tab button {
+        font-size: 1rem;
+    }
+}
